@@ -1,0 +1,6 @@
+ablation_step,mean_ms,std_ms,p95_ms,throughput_ops_sec,throughput_std
+Step 0: Plaintext + B-Tree Index,2.3603,0.5732,4.8028,438.61,94.8
+Step 1: + Tier 2 Deterministic HMAC Index,1.8259,0.1121,3.7545,548.68,34.83
+Step 2: + Tier 3 Randomized AES-256-GCM,2.3377,0.1082,4.9152,428.05,19.88
+Step 3: + Runtime ABAC Policy Filtering,2.5264,0.2832,4.5487,398.81,43.55
+Step 4: + Canonical '_hmac' Tamper Check (Full Config 4),2.3288,0.2349,4.3069,431.99,42.44

@@ -1,0 +1,5 @@
+configuration,docs,bulk_write_ms,mean_ms,std_ms,p95_ms,throughput_ops_sec,throughput_std,data_size_kb,storage_size_kb,index_size_kb,cpu_pct,rss_mem_mb
+Config 1: Default MongoDB (Plaintext),10192,270.12,2.3093,0.7622,4.7795,461.92,134.19,2587.88,4.0,12.0,36.6,54.78
+Config 2: Reproduced PANACEA (Plaintext ABAC),10192,183.64,3.3131,0.4219,6.133,304.81,37.14,2587.88,4.0,12.0,52.8,54.86
+Config 3: Uniform CSFLE (All AES-256-GCM),10192,495.09,114.2588,5.4954,178.6314,8.77,0.42,5206.07,4.0,4.0,81.4,77.07
+Config 4: Proposed Tiered FLE + ABAC + HMAC,10192,658.14,2.4343,0.0719,4.3451,410.68,12.13,6080.08,4.0,12.0,44.3,71.91

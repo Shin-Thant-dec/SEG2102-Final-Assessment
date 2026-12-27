@@ -1,0 +1,17 @@
+configuration,docs,threads,queries,mean_ms,p95_ms,throughput_ops_sec
+Config 1: Default MongoDB (Plaintext),20384,1,40,1.6444,3.6475,590.57
+Config 1: Default MongoDB (Plaintext),20384,4,40,5.2837,32.2716,717.87
+Config 1: Default MongoDB (Plaintext),20384,8,40,7.7771,33.1386,822.61
+Config 1: Default MongoDB (Plaintext),20384,16,40,9.4195,25.8845,613.06
+Config 2: Reproduced PANACEA (Plaintext ABAC),20384,1,40,3.7113,7.1271,265.3
+Config 2: Reproduced PANACEA (Plaintext ABAC),20384,4,40,8.1007,14.0585,460.65
+Config 2: Reproduced PANACEA (Plaintext ABAC),20384,8,40,13.9729,25.2093,445.4
+Config 2: Reproduced PANACEA (Plaintext ABAC),20384,16,40,16.6263,35.1664,404.66
+Config 3: Uniform CSFLE (All AES-256-GCM),20384,1,40,230.3923,284.2915,4.34
+Config 3: Uniform CSFLE (All AES-256-GCM),20384,4,40,867.3377,1036.6172,4.48
+Config 3: Uniform CSFLE (All AES-256-GCM),20384,8,40,1716.0852,2143.613,4.38
+Config 3: Uniform CSFLE (All AES-256-GCM),20384,16,40,3341.7307,4848.8014,4.18
+Config 4: Proposed Tiered FLE + ABAC + HMAC,20384,1,40,2.5988,4.4631,377.51
+Config 4: Proposed Tiered FLE + ABAC + HMAC,20384,4,40,4.4779,8.1274,801.5
+Config 4: Proposed Tiered FLE + ABAC + HMAC,20384,8,40,8.7499,17.1869,711.22
+Config 4: Proposed Tiered FLE + ABAC + HMAC,20384,16,40,10.6933,20.7424,696.17
