@@ -1,0 +1,28 @@
+# Python virtual environments & cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Secrets, keys & local env files
+.env
+.env.local
+*.pem
+*.key
+
+# Local database files & generated logs
+mongo_data/
+logs/
+view_generation/
+
+# Downloaded archives
+*.zip
+
+# Editor & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
